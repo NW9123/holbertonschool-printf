@@ -17,6 +17,8 @@ int _printf(const char *format, ...);
 | `%c` | A single character |
 | `%s` | A string (`(null)` if the pointer is `NULL`) |
 | `%%` | A literal `%` |
+| `%d` | A signed decimal integer |
+| `%i` | A signed decimal integer (same as `%d`) |
 
 An unknown specifier is printed as-is (for example `%r` prints `%r`).
 
@@ -53,6 +55,7 @@ int main(void)
 | `main.h` | Header with all prototypes |
 | `_printf.c` | `_printf` and the specifier dispatcher |
 | `print_functions.c` | Handlers for `%c`, `%s` and `%%` |
+| `print_numbers.c` | Handlers for `%d` and `%i` |
 | `_putchar.c` | Writes one character to stdout |
 
 ## Authors

@@ -18,6 +18,9 @@ int handle_specifier(char spec, va_list *args)
 		return (print_string(args));
 	case '%':
 		return (print_percent(args));
+	case 'd':
+	case 'i':
+		return (print_int(args));
 	default:
 		_putchar('%');
 		_putchar(spec);
