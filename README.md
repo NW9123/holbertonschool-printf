@@ -58,6 +58,20 @@ int main(void)
 | `print_numbers.c` | Handlers for `%d` and `%i` |
 | `_putchar.c` | Writes one character to stdout |
 
+## AI-assisted code review
+
+The codebase was reviewed by an AI model acting as a reviewer only, and every claim was then checked against glibc's `printf`. Focus area: **Error Handling & Edge Cases**.
+
+| File | Content |
+|------|---------|
+| [analysis/00_codebase_overview.md](analysis/00_codebase_overview.md) | Architecture, components and constraints |
+| [analysis/01_focus_area.md](analysis/01_focus_area.md) | Selected focus area and justification |
+| [analysis/02_ai_prompt.md](analysis/02_ai_prompt.md) | The exact prompt sent to the AI |
+| [analysis/02_ai_review.md](analysis/02_ai_review.md) | The AI's full, unedited review |
+| [analysis/03_critique.md](analysis/03_critique.md) | Critique and classification of every finding |
+| [analysis/tests/](analysis/tests/) | Programs that reproduce each claim (`sh analysis/tests/run_edge_cases.sh`) |
+| [POST.md](POST.md) | The blog post |
+
 ## Authors
 
 - NW9123
